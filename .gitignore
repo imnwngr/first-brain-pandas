@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+output/
+*.log
+*.db-wal
+*.db-shm
+*.db-journal
+.DS_Store
+ghp_*
+github_pat_*
+token*
+*token*.txt
+*.token
