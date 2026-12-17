@@ -24,3 +24,9 @@ original-work reservation above. Review applicable ShareAlike obligations before
 public distribution of adaptations.
 
 No complete Stack Overflow data dump or original third-party source code is bundled.
+
+## Publishing updates to the sample
+
+- Publish only the curated map and its reproducible examples. Keep the surrounding `first_brain_lab` research directory, raw corpus, model experiments, credentials, private logs and machine-specific paths out of the repository.
+- Keep user annotations separate from the shared source map. Preserve the attribution and license fields described above for every excerpt.
+- Run the [verification steps](.github/workflows/tests.yml) against the sample. Report only the examples checked. They establish neither whole-corpus coverage nor superiority over other products.
